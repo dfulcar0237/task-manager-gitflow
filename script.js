@@ -53,7 +53,10 @@ addTask.addEventListener("click", () => {
 
     const text = taskInput.value.trim();
 
-    if (text === "") return;
+    if (text === "") {
+        alert("Please write a task");
+        return;
+    }
 
     tasks.push({
         text,
