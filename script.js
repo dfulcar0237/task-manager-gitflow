@@ -27,10 +27,10 @@ function renderTasks(filter = "") {
             </span>
 
             <div class="actions">
-
-                <button class="complete" onclick="toggleTask(${index})">
-                    ✓
-                </button>
+            
+<button class="complete" onclick="toggleTask(${index})">
+    Complete
+</button>
 
                 <button class="edit" onclick="editTask(${index})">
                     Edit
